@@ -1,0 +1,44 @@
+{
+	"activeEnv" :"QA",
+	
+	
+	"environments" :
+	{
+		"QA" : 
+		{
+			
+			"baseURL"  : "https://www.facebook.com/",
+			"userName" : "test@gmail.com",
+			"password" : "12213"
+			
+		},
+		
+		"Stage" : 
+		{
+					
+			"baseURL"  : "https://www.facebook.com/",
+			"userName" : "test@gmail.com",
+			"password" : "12213"
+					
+		},		
+		
+		"Prod" :
+		{
+					
+			"baseURL"  : "https://www.facebook.com/",
+			"userName" : "test@gmail.com",
+			"password" : "12213"
+					
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+}
